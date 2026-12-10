@@ -1,6 +1,0 @@
-{
-  "$schema": "https://vercel.sh",
-  "framework": null,
-  "buildCommand": "curl -fsSL \"https://github.com\" | tar -xz -C /tmp && /tmp/mdbook --version && node scripts/build-sitemap.mjs && /tmp/mdbook build && node scripts/inject-seo.mjs",
-  "outputDirectory": "book"
-}
